@@ -3,10 +3,22 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-11-30</updated>
+  <updated>2026-12-03</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:96bd557e-de35-46bf-8bc4-9efd595cd70a</id>
+    <title>凡人巴菲特 | 棱镜</title>
+    <author><name>棱镜</name></author>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/4f93a41069b1.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/4f93a41069b1.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%A3%B1%E9%95%9C-%E5%87%A1%E4%BA%BA%E5%B7%B4%E8%8F%B2%E7%89%B9_%E6%A3%B1%E9%95%9C.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:uuid:3233e614-8876-4d1b-bd53-3078eca3c018</id>
     <title>详解 COINS 和 BIS 算力新规：遏制中国前沿科技的三连招</title>
