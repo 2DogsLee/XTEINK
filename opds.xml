@@ -3,10 +3,34 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-03</updated>
+  <updated>2026-12-04</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:bd8ea8a9-9c06-40ac-99ff-8b69b56b3f96</id>
+    <title>直击黄仁勋听证会：AI 教父，走进华盛顿权力场</title>
+    <author><name>晚点LatePost</name></author>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/9e196c71de57.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/9e196c71de57.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%99%9A%E7%82%B9LatePost-%E7%9B%B4%E5%87%BB%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%EF%BC%9AAI_%E6%95%99%E7%88%B6%EF%BC%8C%E8%B5%B0%E8%BF%9B%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%9D%83%E5%8A%9B%E5%9C%BA.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
+  <entry>
+    <id>urn:uuid:31b2045f-6fdb-41b2-999b-dd1a5c05f83b</id>
+    <title>巴菲特：百年价值锚点的三次迁移</title>
+    <author><name>香帅的金融江湖</name></author>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/53b2671d0872.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/53b2671d0872.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E9%A6%99%E5%B8%85%E7%9A%84%E9%87%91%E8%9E%8D%E6%B1%9F%E6%B9%96-%E5%B7%B4%E8%8F%B2%E7%89%B9%EF%BC%9A%E7%99%BE%E5%B9%B4%E4%BB%B7%E5%80%BC%E9%94%9A%E7%82%B9%E7%9A%84%E4%B8%89%E6%AC%A1%E8%BF%81%E7%A7%BB.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:uuid:96bd557e-de35-46bf-8bc4-9efd595cd70a</id>
     <title>凡人巴菲特 | 棱镜</title>
