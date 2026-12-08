@@ -3,10 +3,22 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-04</updated>
+  <updated>2026-12-08</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:263a824e-b3e0-4f68-ae70-795cd886625b</id>
+    <title>如果NVDA大树不稳，猢狲们该怎么办——锦成盛11月月度思考（一）</title>
+    <author><name>杭州锦成盛资产管理有限公司</name></author>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/e34e8e764d6c.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/e34e8e764d6c.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%9D%AD%E5%B7%9E%E9%94%A6%E6%88%90%E7%9B%9B%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E5%A6%82%E6%9E%9CNVDA%E5%A4%A7%E6%A0%91%E4%B8%8D%E7%A8%B3%EF%BC%8C%E7%8C%A2%E7%8B%B2%E4%BB%AC%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E%E2%80%94%E2%80%94%E9%94%A6%E6%88%90%E7%9B%9B11%E6%9C%88%E6%9C%88%E5%BA%A6%E6%80%9D%E8%80%83%EF%BC%88%E4%B8%80%EF%BC%89.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>B073DWRRH5</id>
     <title>滚雪球：巴菲特和他的财富人生（套装共2册）</title>
