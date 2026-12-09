@@ -3,10 +3,22 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-08</updated>
+  <updated>2026-12-09</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:e0e9d748-b1e9-47e3-81cb-b6d414c40a8c</id>
+    <title>放下旧故事，看看新脉络——锦成盛11月月度思考（二）</title>
+    <author><name>杭州锦成盛资产管理有限公司</name></author>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/5bf640d618ae.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/5bf640d618ae.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%9D%AD%E5%B7%9E%E9%94%A6%E6%88%90%E7%9B%9B%E8%B5%84%E4%BA%A7%E7%AE%A1%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-%E6%94%BE%E4%B8%8B%E6%97%A7%E6%95%85%E4%BA%8B%EF%BC%8C%E7%9C%8B%E7%9C%8B%E6%96%B0%E8%84%89%E7%BB%9C%E2%80%94%E2%80%94%E9%94%A6%E6%88%90%E7%9B%9B11%E6%9C%88%E6%9C%88%E5%BA%A6%E6%80%9D%E8%80%83%EF%BC%88%E4%BA%8C%EF%BC%89.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:uuid:263a824e-b3e0-4f68-ae70-795cd886625b</id>
     <title>如果NVDA大树不稳，猢狲们该怎么办——锦成盛11月月度思考（一）</title>
