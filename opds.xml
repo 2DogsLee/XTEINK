@@ -3,10 +3,22 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-09</updated>
+  <updated>2026-12-14T02:30:34Z</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:af1a648b-2c79-4b54-b474-cf0557005039</id>
+    <title>AI下半场：组织能力之争｜新皮层周报</title>
+    <author><name>第一财经YiMagazine</name></author>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/a84d32cea61e.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/a84d32cea61e.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8FYiMagazine-AI%E4%B8%8B%E5%8D%8A%E5%9C%BA%EF%BC%9A%E7%BB%84%E7%BB%87%E8%83%BD%E5%8A%9B%E4%B9%8B%E4%BA%89%EF%BD%9C%E6%96%B0%E7%9A%AE%E5%B1%82%E5%91%A8%E6%8A%A5.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:uuid:e0e9d748-b1e9-47e3-81cb-b6d414c40a8c</id>
     <title>放下旧故事，看看新脉络——锦成盛11月月度思考（二）</title>
