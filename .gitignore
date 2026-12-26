@@ -1,0 +1,5 @@
+sync_texts/
+sync_manifest.json
+extract_texts.py
+article_review.txt
+*.tmp_*
