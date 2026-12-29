@@ -3,10 +3,22 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-28</updated>
+  <updated>2026-12-29T02:12:33Z</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:uuid:5011ca95-d0b2-4e11-88aa-8a03d0ae6d12</id>
+    <title>微软CEO年终长文：给活在当下的人，一个AI黄金时代｜甲子发现</title>
+    <author><name>甲子发现</name></author>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/c1b3dd4477bd.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/c1b3dd4477bd.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E7%94%B2%E5%AD%90%E5%8F%91%E7%8E%B0-%E5%BE%AE%E8%BD%AFCEO%E5%B9%B4%E7%BB%88%E9%95%BF%E6%96%87%EF%BC%9A%E7%BB%99%E6%B4%BB%E5%9C%A8%E5%BD%93%E4%B8%8B%E7%9A%84%E4%BA%BA%EF%BC%8C%E4%B8%80%E4%B8%AAAI%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%EF%BD%9C%E7%94%B2%E5%AD%90%E5%8F%91%E7%8E%B0.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:uuid:02d43e9c-a74a-4f7f-96cf-11d2a38fdce4</id>
     <title>把超市开小、不做开业促销：沃尔玛北京重启新店扩张</title>
