@@ -8,6 +8,18 @@
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
+    <id>urn:uuid:5cc0c3d3-f6b4-45de-9a5d-8058d422e72c</id>
+    <title>胜宏投入的产线设备，要赚几代芯片的钱？</title>
+    <author><name>晚点财经</name></author>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/8793d16836b7.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/8793d16836b7.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%99%9A%E7%82%B9%E8%B4%A2%E7%BB%8F-%E8%83%9C%E5%AE%8F%E6%8A%95%E5%85%A5%E7%9A%84%E4%BA%A7%E7%BA%BF%E8%AE%BE%E5%A4%87%EF%BC%8C%E8%A6%81%E8%B5%9A%E5%87%A0%E4%BB%A3%E8%8A%AF%E7%89%87%E7%9A%84%E9%92%B1%EF%BC%9F.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
+  <entry>
     <id>urn:uuid:1ad5a0be-a433-447d-ab6b-7861786e6657</id>
     <title>从 SemiAnalysis 到华尔街，AI 正在改变金融业丨Rollout Lab</title>
     <author><name>晚点LatePost</name></author>
