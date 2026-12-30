@@ -3,10 +3,20 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-29</updated>
+  <updated>2026-12-30</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:wechat:八行——80亿分之1诞生的那一个月</id>
+    <title>八行——80亿分之1诞生的那一个月</title>
+    <author><name>Jin&#x27;s Earth</name></author>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/Jin%27s%20Earth-%E5%85%AB%E8%A1%8C%E2%80%94%E2%80%9480%E4%BA%BF%E5%88%86%E4%B9%8B1%E8%AF%9E%E7%94%9F%E7%9A%84%E9%82%A3%E4%B8%80%E4%B8%AA%E6%9C%88.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:wechat:每度电少赚 25%，宁德时代的利润去哪儿了</id>
     <title>每度电少赚 25%，宁德时代的利润去哪儿了</title>
