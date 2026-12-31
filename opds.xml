@@ -8,6 +8,18 @@
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
+    <id>urn:uuid:745305aa-2aaf-40d7-8b60-16bdd1ea7f42</id>
+    <title>2026 年末晚点回访</title>
+    <author><name>晚点LatePost</name></author>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/image" href="https://2dogslee.github.io/XTEINK/covers/89782b7bbe0a.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://2dogslee.github.io/XTEINK/covers/89782b7bbe0a.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%99%9A%E7%82%B9LatePost-2026_%E5%B9%B4%E6%9C%AB%E6%99%9A%E7%82%B9%E5%9B%9E%E8%AE%BF.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
+  <entry>
     <id>urn:uuid:a783e21a-4897-49db-8180-a518cc17ef3d</id>
     <title>在大厂做 AI 改造，想尽办法换掉同事</title>
     <author><name>晚点LatePost</name></author>
