@@ -3,10 +3,20 @@
   <id>urn:xteink:catalog</id>
   <title>XTEINK 书库</title>
   <subtitle>微信公众号文章电子书</subtitle>
-  <updated>2026-12-30</updated>
+  <updated>2027-01-02</updated>
   <author><name>XTEINK</name><uri>https://2dogslee.github.io/XTEINK</uri></author>
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <entry>
+    <id>urn:wechat:王川：为什么知识不诚实的人容易倾家荡产</id>
+    <title>王川：为什么知识不诚实的人容易倾家荡产</title>
+    <author><name>investguru</name></author>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/investguru-%E7%8E%8B%E5%B7%9D%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E7%9F%A5%E8%AF%86%E4%B8%8D%E8%AF%9A%E5%AE%9E%E7%9A%84%E4%BA%BA%E5%AE%B9%E6%98%93%E5%80%BE%E5%AE%B6%E8%8D%A1%E4%BA%A7.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
   <entry>
     <id>urn:wechat:八行——80亿分之1诞生的那一个月</id>
     <title>八行——80亿分之1诞生的那一个月</title>
