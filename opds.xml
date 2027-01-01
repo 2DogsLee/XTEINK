@@ -8,6 +8,26 @@
   <link rel="self" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://2dogslee.github.io/XTEINK/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
   <entry>
+    <id>urn:uuid:a783e21a-4897-49db-8180-a518cc17ef3d</id>
+    <title>在大厂做 AI 改造，想尽办法换掉同事</title>
+    <author><name>晚点LatePost</name></author>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%99%9A%E7%82%B9LatePost-%E5%9C%A8%E5%A4%A7%E5%8E%82%E5%81%9A_AI_%E6%94%B9%E9%80%A0%EF%BC%8C%E6%83%B3%E5%B0%BD%E5%8A%9E%E6%B3%95%E6%8D%A2%E6%8E%89%E5%90%8C%E4%BA%8B.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
+  <entry>
+    <id>urn:uuid:745305aa-2aaf-40d7-8b60-16bdd1ea7f42</id>
+    <title>2026 年末晚点回访</title>
+    <author><name>晚点LatePost</name></author>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <dc:language>zh-CN</dc:language>
+    <dc:publisher>XTEINK</dc:publisher>
+    <link rel="http://opds-spec.org/acquisition" href="https://2dogslee.github.io/XTEINK/books/%E6%99%9A%E7%82%B9LatePost-2026_%E5%B9%B4%E6%9C%AB%E6%99%9A%E7%82%B9%E5%9B%9E%E8%AE%BF.epub" type="application/epub+zip"/>
+    <link rel="alternate" href="https://2dogslee.github.io/XTEINK/index.html" type="text/html"/>
+  </entry>
+  <entry>
     <id>urn:wechat:王川：为什么知识不诚实的人容易倾家荡产</id>
     <title>王川：为什么知识不诚实的人容易倾家荡产</title>
     <author><name>investguru</name></author>
